@@ -11,5 +11,9 @@ Visitor contact form: validation, submission messaging, and the contact page scr
 
 ## Entry points
 
-- Page: `contact.html` at the repo root
+- Page: `contact.html` at the repo root (preview copy: `preview/contact.html` after `npm run build`)
 - Tests: `contact/**/*.test.ts` via `npm test`
+
+## Related docs
+
+- Feature map: [docs/feature-map/contact.md](../docs/feature-map/contact.md)
