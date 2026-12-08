@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "outDir": "contact/dist",
+    "rootDir": "contact",
+    "strict": true,
+    "skipLibCheck": true,
+    "declaration": false
+  },
+  "include": [
+    "contact/validation.ts",
+    "contact/submission.ts",
+    "contact/form-init.ts"
+  ]
+}

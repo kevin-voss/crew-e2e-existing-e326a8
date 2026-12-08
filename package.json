@@ -3,6 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "echo \"no tests yet\" && exit 0"
+    "build": "tsc -p tsconfig.emit.json && mkdir -p preview/contact && cp index.html contact.html preview/ && cp -r contact/dist preview/contact/dist",
+    "test": "echo \"no tests yet\" && vitest run && exit 0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "jsdom": "31.0.1",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
   }
 }
